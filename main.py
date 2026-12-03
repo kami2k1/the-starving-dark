@@ -7,12 +7,12 @@ reads it: one original name, three words, nothing else.
 """
 import os
 
-NAME = "The Starving Dark"
-# Why this name: "Starving" gives the menace (a hunger that cannot be
-# fed), "Dark" gives the scale (not a place or a creature, but the dark
-# itself), and "The" frames it as a title spoken before the last fight.
-# Three plain words, easy to remember days later, no familiar fantasy
-# parts blended together — it is a hunger, not a king, a lord or a god.
+NAME = "The Unmaking King"
+# Why this name: "Unmaking" gives the menace (a king who unmakes the
+# world itself, not just a place or a creature), "King" gives the scale
+# and the title spoken before the last fight. Three plain words, easy to
+# remember days later, no familiar fantasy parts blended together — it
+# is an ending, not a hunger, a lord or a god.
 
 
 def main():
